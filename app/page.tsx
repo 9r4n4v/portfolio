@@ -270,7 +270,7 @@ export default function Home() {
 
 </motion.section>
 
-{/* ================= EXPERIENCE ================= */}
+
 {/* ================= EXPERIENCE ================= */}
 <motion.section
   initial={{ opacity: 0 }}
